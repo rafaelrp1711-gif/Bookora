@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>A Sombra do Vento — Estante</title>
+    <meta
+      name="description"
+      content="Detalhes, avaliações e compatibilidade de leitura para A Sombra do Vento, de Carlos Ruiz Zafón."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <script src="script.js"></script>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <a href="index.html" class="logo"
+          ><span class="logo-mark"></span> Estante</a
+        >
+        <nav class="nav-links">
+          <a href="index.html">Descobrir</a>
+          <a href="livro.html" class="active">Livros</a>
+          <a href="perfil.html">Minha Biblioteca</a>
+          <a href="perfil.html#desafios">Desafios</a>
+          <a href="perfil.html#ranking">Ranking</a>
+        </nav>
+        <form class="nav-search" role="search">
+          <svg
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <circle cx="11" cy="11" r="7" />
+            <path d="M21 21l-4.3-4.3" />
+          </svg>
+          <input
+            type="search"
+            placeholder="Buscar livros, autores…"
+            aria-label="Buscar"
+          />
+        </form>
+        <div class="nav-actions">
+          <a href="perfil.html" class="nav-avatar" aria-label="Meu perfil"
+            >JL</a
+          >
+          <button class="mobile-toggle" aria-label="Abrir menu">☰</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ============================== DETALHE DO LIVRO ============================== -->
+    <section class="section" style="padding-bottom: var(--space-md)">
+      <div class="container book-hero">
+        <div class="book-hero-cover anim-scaleIn">
+          <img
+            src="assets/images/cover-01.svg"
+            alt="Capa de A Sombra do Vento"
+          />
+        </div>
+        <div class="book-hero-info anim-slideLeft">
+          <span class="genre-tag">Ficção · Mistério Literário</span>
+          <h1>A Sombra do Vento</h1>
+          <p class="book-author-full">Carlos Ruiz Zafón</p>
+          <div class="book-rating" style="font-size: 1rem">
+            <span class="stars">★★★★★</span>
+            <strong style="color: var(--brown-950)">4.8</strong>
+            <span>· 12.482 avaliações</span>
+          </div>
+
+          <div class="book-meta-row">
+            <div class="book-meta-item"><span>Páginas</span><b>576</b></div>
+            <div class="book-meta-item"><span>Publicação</span><b>2001</b></div>
+            <div class="book-meta-item"><span>Idioma</span><b>Espanhol</b></div>
+            <div class="book-meta-item"><span>Leitores</span><b>34.2k</b></div>
+          </div>
+
+          <p class="book-synopsis">
+            Barcelona, 1945. Daniel Sempere é levado por seu pai ao Cemitério
+            dos Livros Esquecidos, onde encontra um romance que mudará sua vida
+            para sempre. Ao tentar descobrir mais sobre o misterioso autor,
+            Daniel se vê envolto em um enigma que atravessa gerações e guarda
+            segredos sombrios da cidade.
+          </p>
+
+          <div class="book-shelf-actions">
+            <a href="#" class="btn btn-primary">+ Adicionar à Estante</a>
+            <a href="#" class="btn btn-secondary">Quero Ler</a>
+            <a href="#" class="btn btn-secondary">Marcar como Lido</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== BOOK MATCH ============================== -->
+    <section class="section section-alt">
+      <div class="container">
+        <span class="eyebrow">Recurso exclusivo Estante</span>
+        <h2 class="section-title" style="margin-bottom: var(--space-md)">
+          Seu Book Match
+        </h2>
+        <div class="match-panel anim-fadeIn">
+          <div class="match-score" style="--score: 97">
+            <div class="match-score-label">97%<span>Compatibilidade</span></div>
+          </div>
+          <div class="match-bars">
+            <div class="match-bar-row">
+              <span>Ritmo narrativo</span>
+              <div class="match-bar-track">
+                <div
+                  class="match-bar-fill"
+                  style="--target: 94%; width: 94%"
+                ></div>
+              </div>
+              <span>94%</span>
+            </div>
+            <div class="match-bar-row">
+              <span>Complexidade</span>
+              <div class="match-bar-track">
+                <div
+                  class="match-bar-fill"
+                  style="--target: 88%; width: 88%"
+                ></div>
+              </div>
+              <span>88%</span>
+            </div>
+            <div class="match-bar-row">
+              <span>Gênero favorito</span>
+              <div class="match-bar-track">
+                <div
+                  class="match-bar-fill"
+                  style="--target: 99%; width: 99%"
+                ></div>
+              </div>
+              <span>99%</span>
+            </div>
+            <div class="match-bar-row">
+              <span>Tamanho ideal</span>
+              <div class="match-bar-track">
+                <div
+                  class="match-bar-fill"
+                  style="--target: 91%; width: 91%"
+                ></div>
+              </div>
+              <span>91%</span>
+            </div>
+            <p
+              style="
+                font-size: 0.85rem;
+                color: var(--brown-400);
+                margin-top: 0.4rem;
+              "
+            >
+              Baseado no seu histórico de leituras em mistério literário e sua
+              preferência por narrativas atmosféricas de ritmo médio.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== AVALIAÇÕES ============================== -->
+    <section class="section">
+      <div class="container">
+        <span class="eyebrow">O que os leitores acharam</span>
+        <h2 class="section-title" style="margin-bottom: var(--space-md)">
+          Avaliações
+        </h2>
+        <div class="review-summary anim-slideUp">
+          <div class="review-avg">
+            <div class="num">4.8</div>
+            <div
+              class="stars"
+              style="justify-content: center; margin: 0.4rem 0"
+            >
+              ★★★★★
+            </div>
+            <p style="font-size: 0.8rem; color: var(--brown-400)">
+              12.482 avaliações
+            </p>
+          </div>
+          <div class="rating-bars">
+            <div class="rating-bar-row">
+              <span>5★</span>
+              <div class="rating-bar-track">
+                <div class="rating-bar-fill" style="width: 78%"></div>
+              </div>
+              <span>78%</span>
+            </div>
+            <div class="rating-bar-row">
+              <span>4★</span>
+              <div class="rating-bar-track">
+                <div class="rating-bar-fill" style="width: 15%"></div>
+              </div>
+              <span>15%</span>
+            </div>
+            <div class="rating-bar-row">
+              <span>3★</span>
+              <div class="rating-bar-track">
+                <div class="rating-bar-fill" style="width: 5%"></div>
+              </div>
+              <span>5%</span>
+            </div>
+            <div class="rating-bar-row">
+              <span>2★</span>
+              <div class="rating-bar-track">
+                <div class="rating-bar-fill" style="width: 1.5%"></div>
+              </div>
+              <span>1.5%</span>
+            </div>
+            <div class="rating-bar-row">
+              <span>1★</span>
+              <div class="rating-bar-track">
+                <div class="rating-bar-fill" style="width: 0.5%"></div>
+              </div>
+              <span>0.5%</span>
+            </div>
+          </div>
+        </div>
+
+        <div
+          style="
+            margin-top: var(--space-md);
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            padding: 1rem 1.8rem;
+            box-shadow: var(--shadow-soft);
+          "
+        >
+          <div class="comment-card">
+            <span class="testi-avatar" style="flex-shrink: 0">MF</span>
+            <div class="comment-body">
+              <div class="comment-head">
+                <span class="comment-name">Mariana Ferraz</span
+                ><span class="comment-date">há 3 dias</span>
+              </div>
+              <div class="stars" style="margin-bottom: 0.3rem">★★★★★</div>
+              <p class="comment-text">
+                Um dos livros mais atmosféricos que já li. A ambientação de
+                Barcelona no pós-guerra é tão bem construída que dá vontade de
+                visitar cada rua descrita.
+              </p>
+            </div>
+          </div>
+          <div class="comment-card">
+            <span
+              class="testi-avatar"
+              style="
+                flex-shrink: 0;
+                background: linear-gradient(
+                  135deg,
+                  var(--gold-light),
+                  var(--gold)
+                );
+                color: var(--brown-950);
+              "
+              >RC</span
+            >
+            <div class="comment-body">
+              <div class="comment-head">
+                <span class="comment-name">Rafael Costa</span
+                ><span class="comment-date">há 1 semana</span>
+              </div>
+              <div class="stars" style="margin-bottom: 0.3rem">★★★★★</div>
+              <p class="comment-text">
+                A trama dentro da trama é genial. Zafón constrói um mistério em
+                camadas que só se revela completamente nas últimas cem páginas.
+              </p>
+            </div>
+          </div>
+          <div class="comment-card">
+            <span
+              class="testi-avatar"
+              style="
+                flex-shrink: 0;
+                background: linear-gradient(135deg, #8a6a4a, var(--brown-800));
+              "
+              >TL</span
+            >
+            <div class="comment-body">
+              <div class="comment-head">
+                <span class="comment-name">Thiago Lemos</span
+                ><span class="comment-date">há 2 semanas</span>
+              </div>
+              <div class="stars" style="margin-bottom: 0.3rem">★★★★☆</div>
+              <p class="comment-text">
+                Achei o ritmo um pouco lento no início, mas a partir da metade
+                não consegui mais largar. Personagens muito bem construídos.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== LIVROS SEMELHANTES ============================== -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Se você gostou deste</span>
+            <h2 class="section-title">Livros semelhantes</h2>
+          </div>
+        </div>
+        <div class="book-grid">
+          <article class="book-card anim-slideUp d1">
+            <div class="book-cover">
+              <img
+                src="assets/images/cover-09.svg"
+                alt="Capa de Norwegian Wood"
+              />
+            </div>
+            <h3 class="book-title">Norwegian Wood</h3>
+            <p class="book-author">Haruki Murakami</p>
+            <div class="book-rating">★★★★★ <span>4.7</span></div>
+          </article>
+          <article class="book-card anim-slideUp d2">
+            <div class="book-cover">
+              <img
+                src="assets/images/cover-14.svg"
+                alt="Capa de Ensaio Sobre a Cegueira"
+              />
+            </div>
+            <h3 class="book-title">Ensaio Sobre a Cegueira</h3>
+            <p class="book-author">José Saramago</p>
+            <div class="book-rating">★★★★★ <span>4.7</span></div>
+          </article>
+          <article class="book-card anim-slideUp d3">
+            <div class="book-cover">
+              <img
+                src="assets/images/cover-17.svg"
+                alt="Capa de A Metamorfose"
+              />
+            </div>
+            <h3 class="book-title">A Metamorfose</h3>
+            <p class="book-author">Franz Kafka</p>
+            <div class="book-rating">★★★★★ <span>4.6</span></div>
+          </article>
+          <article class="book-card anim-slideUp d4">
+            <div class="book-cover">
+              <img
+                src="assets/images/cover-03.svg"
+                alt="Capa de O Nome do Vento"
+              />
+            </div>
+            <h3 class="book-title">O Nome do Vento</h3>
+            <p class="book-author">Patrick Rothfuss</p>
+            <div class="book-rating">★★★★★ <span>4.8</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== NEWSLETTER ============================== -->
+    <section class="section">
+      <div class="container">
+        <div class="newsletter-panel anim-fadeIn">
+          <div>
+            <span class="eyebrow" style="color: var(--gold-light)"
+              >Não perca nenhum lançamento</span
+            >
+            <h2>Receba recomendações direto no seu e-mail</h2>
+          </div>
+          <form class="newsletter-form">
+            <input
+              type="email"
+              placeholder="seu@email.com"
+              aria-label="E-mail"
+            />
+            <button type="submit" class="btn btn-gold">Inscrever-se</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="index.html" class="logo" style="color: var(--bg)"
+              ><span class="logo-mark"></span> Estante</a
+            >
+            <p>
+              Uma plataforma para descobrir, organizar e viver histórias — feita
+              para quem ama ler.
+            </p>
+            <div class="footer-social">
+              <a href="#" aria-label="Instagram">◎</a>
+              <a href="#" aria-label="Twitter/X">✕</a>
+              <a href="#" aria-label="Pinterest">📌</a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h5>Explorar</h5>
+            <a href="index.html">Início</a><a href="livro.html">Livros</a
+            ><a href="perfil.html">Biblioteca</a><a href="#">Autores</a>
+          </div>
+          <div class="footer-col">
+            <h5>Comunidade</h5>
+            <a href="#">Desafios</a><a href="#">Ranking</a
+            ><a href="#">Clube do Livro</a><a href="#">Fóruns</a>
+          </div>
+          <div class="footer-col">
+            <h5>Empresa</h5>
+            <a href="#">Sobre nós</a><a href="#">Carreiras</a
+            ><a href="#">Imprensa</a><a href="#">Contato</a>
+          </div>
+          <div class="footer-col">
+            <h5>Legal</h5>
+            <a href="#">Privacidade</a><a href="#">Termos de uso</a
+            ><a href="#">Cookies</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Estante. Todos os direitos reservados.</span>
+          <span>Feito com 📖 para leitores de todos os gêneros.</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

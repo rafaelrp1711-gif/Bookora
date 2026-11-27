@@ -1,0 +1,707 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meu Perfil — Estante</title>
+    <meta
+      name="description"
+      content="Dashboard de leitura, conquistas, estante virtual 3D e estatísticas premium do leitor na Estante."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <script src="script.js"></script>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <a href="index.html" class="logo"
+          ><span class="logo-mark"></span> Estante</a
+        >
+        <nav class="nav-links">
+          <a href="index.html">Descobrir</a>
+          <a href="livro.html">Livros</a>
+          <a href="perfil.html" class="active">Minha Biblioteca</a>
+          <a href="#desafios">Desafios</a>
+          <a href="#ranking">Ranking</a>
+        </nav>
+        <form class="nav-search" role="search">
+          <svg
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <circle cx="11" cy="11" r="7" />
+            <path d="M21 21l-4.3-4.3" />
+          </svg>
+          <input
+            type="search"
+            placeholder="Buscar livros, autores…"
+            aria-label="Buscar"
+          />
+        </form>
+        <div class="nav-actions">
+          <a href="perfil.html" class="nav-avatar" aria-label="Meu perfil"
+            >JL</a
+          >
+          <button class="mobile-toggle" aria-label="Abrir menu">☰</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ============================== CABEÇALHO DO PERFIL ============================== -->
+    <section class="section" style="padding-bottom: 0">
+      <div class="container">
+        <div class="profile-hero anim-fadeIn">
+          <div class="profile-avatar-lg">JL</div>
+          <div>
+            <h1 class="profile-name">Joana Lima</h1>
+            <p class="profile-handle">@joanalima · leitora desde 2021</p>
+            <p class="profile-bio">
+              Apaixonada por ficção literária e fantasia épica. Sempre com um
+              livro na bolsa e um chá ao lado. 📖🍵
+            </p>
+            <div class="profile-tabs">
+              <span class="profile-tab active">Visão geral</span>
+              <span class="profile-tab">Biblioteca</span>
+              <span class="profile-tab">Conquistas</span>
+              <span class="profile-tab">Estatísticas</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== DASHBOARD DO LEITOR ============================== -->
+    <section class="section">
+      <div class="container">
+        <span class="eyebrow">Seu progresso em 2026</span>
+        <h2 class="section-title" style="margin-bottom: var(--space-md)">
+          Dashboard do Leitor
+        </h2>
+
+        <div class="dashboard-grid">
+          <div class="dash-card accent-moss anim-scaleIn d1">
+            <span class="eyebrow">Meta anual</span>
+            <div class="progress-ring" style="--pct: 68%">
+              <div class="ring-label">34<small>/ 50 livros</small></div>
+            </div>
+          </div>
+
+          <div class="dash-card row-2 anim-scaleIn d2">
+            <span class="eyebrow">Evolução de leitura</span>
+            <p class="sub">Livros concluídos por mês</p>
+            <div class="bar-chart" style="margin-bottom: 1.6rem">
+              <div class="bar" style="height: 38%; --i: 1">
+                <span>Jan</span>
+              </div>
+              <div class="bar" style="height: 52%"><span>Fev</span></div>
+              <div class="bar" style="height: 30%"><span>Mar</span></div>
+              <div class="bar" style="height: 70%"><span>Abr</span></div>
+              <div class="bar" style="height: 64%"><span>Mai</span></div>
+              <div class="bar" style="height: 88%"><span>Jun</span></div>
+              <div class="bar" style="height: 56%"><span>Jul</span></div>
+            </div>
+          </div>
+
+          <div class="dash-card anim-scaleIn d3">
+            <span class="eyebrow">Páginas lidas</span>
+            <div class="value">11.284</div>
+            <p class="sub">+890 esta semana</p>
+          </div>
+
+          <div class="dash-card anim-scaleIn d4">
+            <span class="eyebrow">Tempo de leitura</span>
+            <div class="value">312h</div>
+            <p class="sub">≈ 13 dias corridos</p>
+          </div>
+
+          <div class="dash-card accent-gold anim-scaleIn d5">
+            <span class="eyebrow">Sequência de leitura</span>
+            <div class="value">18 dias 🔥</div>
+            <div class="streak-row">
+              <div class="streak-day filled">S</div>
+              <div class="streak-day filled">T</div>
+              <div class="streak-day filled">Q</div>
+              <div class="streak-day filled">Q</div>
+              <div class="streak-day filled">S</div>
+              <div class="streak-day filled">S</div>
+              <div class="streak-day filled">D</div>
+            </div>
+          </div>
+
+          <div class="dash-card span-2 anim-scaleIn d6">
+            <span class="eyebrow">Gêneros favoritos</span>
+            <div style="margin-top: 0.8rem">
+              <span class="tag-chip">Fantasia — 38%</span>
+              <span class="tag-chip">Ficção Literária — 26%</span>
+              <span class="tag-chip">Suspense — 18%</span>
+              <span class="tag-chip">Clássicos — 12%</span>
+              <span class="tag-chip">Outros — 6%</span>
+            </div>
+          </div>
+
+          <div class="dash-card span-2 anim-scaleIn d7">
+            <span class="eyebrow">Lendo atualmente</span>
+            <div
+              style="
+                display: flex;
+                gap: 1rem;
+                margin-top: 0.8rem;
+                align-items: center;
+              "
+            >
+              <img
+                src="assets/images/cover-03.svg"
+                alt="Capa de O Nome do Vento"
+                style="
+                  width: 56px;
+                  border-radius: 6px;
+                  box-shadow: var(--shadow-soft);
+                "
+              />
+              <div>
+                <p
+                  style="
+                    font-family: var(--font-display);
+                    font-weight: 600;
+                    color: var(--brown-950);
+                  "
+                >
+                  O Nome do Vento
+                </p>
+                <p class="sub" style="margin-top: 0.2rem">
+                  62% concluído · pág. 412 de 662
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== MINHAS LISTAS ============================== -->
+    <section class="section section-alt">
+      <div class="container">
+        <span class="eyebrow">Sua biblioteca pessoal</span>
+        <h2 class="section-title" style="margin-bottom: var(--space-md)">
+          Minhas listas
+        </h2>
+
+        <div class="shelf-tabs-grid">
+          <div class="shelf-stat anim-fadeIn"><b>34</b><span>Lidos</span></div>
+          <div class="shelf-stat anim-fadeIn">
+            <b>3</b><span>Lendo agora</span>
+          </div>
+          <div class="shelf-stat anim-fadeIn">
+            <b>27</b><span>Quero ler</span>
+          </div>
+          <div class="shelf-stat anim-fadeIn">
+            <b>15</b><span>Lista de desejos</span>
+          </div>
+        </div>
+
+        <div class="section-head" style="margin-top: var(--space-md)">
+          <div><span class="eyebrow">Lendo atualmente</span></div>
+        </div>
+        <div class="book-grid">
+          <article class="book-card anim-slideUp d1">
+            <div class="book-cover">
+              <img
+                src="assets/images/cover-03.svg"
+                alt="Capa de O Nome do Vento"
+              />
+            </div>
+            <h3 class="book-title">O Nome do Vento</h3>
+            <p class="book-author">Patrick Rothfuss</p>
+          </article>
+          <article class="book-card anim-slideUp d2">
+            <div class="book-cover">
+              <img src="assets/images/cover-15.svg" alt="Capa de Americanah" />
+            </div>
+            <h3 class="book-title">Americanah</h3>
+            <p class="book-author">Chimamanda N. Adichie</p>
+          </article>
+          <article class="book-card anim-slideUp d3">
+            <div class="book-cover">
+              <img
+                src="assets/images/cover-07.svg"
+                alt="Capa de Grande Sertão: Veredas"
+              />
+            </div>
+            <h3 class="book-title">Grande Sertão: Veredas</h3>
+            <p class="book-author">Guimarães Rosa</p>
+          </article>
+        </div>
+
+        <div class="section-head" style="margin-top: var(--space-lg)">
+          <div><span class="eyebrow">Quero ler</span></div>
+        </div>
+        <div class="book-grid">
+          <article class="book-card anim-slideUp d1">
+            <div class="book-cover">
+              <img
+                src="assets/images/cover-13.svg"
+                alt="Capa de O Conto da Aia"
+              />
+            </div>
+            <h3 class="book-title">O Conto da Aia</h3>
+            <p class="book-author">Margaret Atwood</p>
+          </article>
+          <article class="book-card anim-slideUp d2">
+            <div class="book-cover">
+              <img src="assets/images/cover-16.svg" alt="Capa de Neuromancer" />
+            </div>
+            <h3 class="book-title">Neuromancer</h3>
+            <p class="book-author">William Gibson</p>
+          </article>
+          <article class="book-card anim-slideUp d3">
+            <div class="book-cover">
+              <img
+                src="assets/images/cover-19.svg"
+                alt="Capa de Frankenstein"
+              />
+            </div>
+            <h3 class="book-title">Frankenstein</h3>
+            <p class="book-author">Mary Shelley</p>
+          </article>
+          <article class="book-card anim-slideUp d4">
+            <div class="book-cover">
+              <img
+                src="assets/images/cover-20.svg"
+                alt="Capa de Perto do Coração Selvagem"
+              />
+            </div>
+            <h3 class="book-title">Perto do Coração Selvagem</h3>
+            <p class="book-author">Clarice Lispector</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== ESTANTE 3D ============================== -->
+    <section class="section">
+      <div class="container">
+        <span class="eyebrow">Recurso exclusivo Estante</span>
+        <h2 class="section-title" style="margin-bottom: var(--space-sm)">
+          Biblioteca 3D
+        </h2>
+        <p class="lede" style="margin-bottom: var(--space-md)">
+          Sua coleção pessoal, organizada como uma estante de verdade. Passe o
+          mouse sobre os livros para senti-los ganhar vida.
+        </p>
+
+        <div class="shelf-unit">
+          <div class="shelf-row anim-slideUp d1">
+            <div class="spine c1 w-mid">Duna</div>
+            <div class="spine c2 w-narrow">1984</div>
+            <div class="spine c3 w-wide">A Sombra do Vento</div>
+            <div class="spine c4 w-mid">Circe</div>
+            <div class="spine c5 w-narrow">O Hobbit</div>
+            <div class="spine c6 w-mid">Norwegian Wood</div>
+            <div class="spine c1 w-narrow">Kafka</div>
+            <div class="spine c2 w-wide">Cem Anos de Solidão</div>
+            <div class="spine c3 w-mid">Frankenstein</div>
+            <div class="spine c4 w-narrow">Orgulho</div>
+          </div>
+          <div class="shelf-row anim-slideUp d3">
+            <div class="spine c5 w-wide">Grande Sertão</div>
+            <div class="spine c6 w-mid">Torto Arado</div>
+            <div class="spine c1 w-narrow">Saramago</div>
+            <div class="spine c2 w-mid">Americanah</div>
+            <div class="spine c3 w-narrow">Kundera</div>
+            <div class="spine c4 w-wide">O Nome do Vento</div>
+            <div class="spine c5 w-mid">Neuromancer</div>
+            <div class="spine c6 w-narrow">Atwood</div>
+            <div class="spine c1 w-mid">Clarice L.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== ESTATÍSTICAS PREMIUM ============================== -->
+    <section class="section section-dark">
+      <div class="container">
+        <span class="eyebrow">Análise completa</span>
+        <h2 class="section-title" style="margin-bottom: var(--space-md)">
+          Estatísticas Premium
+        </h2>
+        <div class="premium-stats-grid">
+          <div class="pstat-card anim-scaleIn d1">
+            <div class="lbl">Horas de leitura</div>
+            <div class="val">312h</div>
+          </div>
+          <div class="pstat-card anim-scaleIn d2">
+            <div class="lbl">Páginas lidas</div>
+            <div class="val">11.284</div>
+          </div>
+          <div class="pstat-card anim-scaleIn d3">
+            <div class="lbl">Média por mês</div>
+            <div class="val">5,6 livros</div>
+          </div>
+          <div class="pstat-card anim-scaleIn d4">
+            <div class="lbl">Autor favorito</div>
+            <div class="val">Clarice Lispector</div>
+          </div>
+          <div class="pstat-card anim-scaleIn d5">
+            <div class="lbl">Gênero favorito</div>
+            <div class="val">Fantasia</div>
+          </div>
+          <div class="pstat-card anim-scaleIn d6">
+            <div class="lbl">Maior livro</div>
+            <div class="val">Grande Sertão · 624 pág.</div>
+          </div>
+          <div class="pstat-card anim-scaleIn d7">
+            <div class="lbl">Menor livro</div>
+            <div class="val">A Metamorfose · 96 pág.</div>
+          </div>
+          <div class="pstat-card anim-scaleIn d8">
+            <div class="lbl">Melhor avaliação</div>
+            <div class="val">Cem Anos de Solidão · 5★</div>
+          </div>
+          <div class="pstat-card anim-scaleIn d1">
+            <div class="lbl">Livro mais antigo</div>
+            <div class="val">Orgulho e Preconceito · 1813</div>
+          </div>
+          <div class="pstat-card anim-scaleIn d2">
+            <div class="lbl">Livro mais recente</div>
+            <div class="val">Torto Arado · 2019</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== CONQUISTAS ============================== -->
+    <section class="section">
+      <div class="container">
+        <span class="eyebrow">Suas medalhas</span>
+        <h2 class="section-title" style="margin-bottom: var(--space-md)">
+          Sistema de Conquistas
+        </h2>
+        <div class="achv-grid">
+          <div class="achv-card anim-scaleIn d1">
+            <div class="achv-icon">🏅</div>
+            <p class="achv-name">Primeiro Livro</p>
+            <p class="achv-desc">Concluiu sua primeira leitura</p>
+          </div>
+          <div class="achv-card anim-scaleIn d2">
+            <div class="achv-icon">📚</div>
+            <p class="achv-name">10 Livros Lidos</p>
+            <p class="achv-desc">Alcançou a marca de 10 leituras</p>
+          </div>
+          <div class="achv-card anim-scaleIn d3">
+            <div class="achv-icon">🐉</div>
+            <p class="achv-name">Mestre da Fantasia</p>
+            <p class="achv-desc">20 livros de fantasia concluídos</p>
+          </div>
+          <div class="achv-card anim-scaleIn d4">
+            <div class="achv-icon">🌙</div>
+            <p class="achv-name">Leitor Noturno</p>
+            <p class="achv-desc">Leu depois da meia-noite 15 vezes</p>
+          </div>
+          <div class="achv-card anim-scaleIn d5">
+            <div class="achv-icon">🏃</div>
+            <p class="achv-name">Maratona Literária</p>
+            <p class="achv-desc">5 livros em uma única semana</p>
+          </div>
+          <div class="achv-card locked anim-scaleIn d6">
+            <div class="achv-icon">🏺</div>
+            <p class="achv-name">Explorador de Clássicos</p>
+            <p class="achv-desc">Bloqueada · leia 10 clássicos</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== READING JOURNEY ============================== -->
+    <section class="section section-alt">
+      <div class="container">
+        <span class="eyebrow">Sua trajetória</span>
+        <h2 class="section-title" style="margin-bottom: var(--space-md)">
+          Reading Journey
+        </h2>
+        <div class="timeline">
+          <div class="timeline-item anim-slideRight d1">
+            <span class="timeline-month">Junho 2026</span>
+            <div class="timeline-body">
+              <h4>Mês de maior produtividade</h4>
+              <p>
+                7 livros concluídos, com destaque para "Cem Anos de Solidão" —
+                sua avaliação máxima do ano.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item anim-slideRight d2">
+            <span class="timeline-month">Abril 2026</span>
+            <div class="timeline-body">
+              <h4>Início da jornada em fantasia épica</h4>
+              <p>
+                Começou "O Nome do Vento" e desde então 38% das suas leituras
+                são do gênero.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item anim-slideRight d3">
+            <span class="timeline-month">Janeiro 2026</span>
+            <div class="timeline-body">
+              <h4>Nova meta anual definida</h4>
+              <p>
+                Estabeleceu a meta de 50 livros em 2026 — 36% acima do ano
+                anterior.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item anim-slideRight d4">
+            <span class="timeline-month">Novembro 2021</span>
+            <div class="timeline-body">
+              <h4>Primeira leitura registrada</h4>
+              <p>"O Alquimista" marcou o início da sua jornada na Estante.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== DESAFIOS DE LEITURA ============================== -->
+    <section class="section" id="desafios">
+      <div class="container">
+        <span class="eyebrow">Supere seus limites</span>
+        <h2 class="section-title" style="margin-bottom: var(--space-md)">
+          Desafios de Leitura
+        </h2>
+        <div class="dashboard-grid">
+          <div class="dash-card span-2 anim-slideUp d1">
+            <span class="eyebrow">Desafio 2026</span>
+            <p class="sub" style="margin: 0.4rem 0 0.8rem">
+              Leia 50 livros até dezembro
+            </p>
+            <div class="rating-bar-track" style="height: 12px">
+              <div
+                class="rating-bar-fill"
+                style="
+                  width: 68%;
+                  background: linear-gradient(
+                    90deg,
+                    var(--gold),
+                    var(--moss-500)
+                  );
+                "
+              ></div>
+            </div>
+            <p class="sub" style="margin-top: 0.5rem">
+              34 de 50 livros · 68% concluído
+            </p>
+          </div>
+          <div class="dash-card span-2 anim-slideUp d2">
+            <span class="eyebrow">Desafio de Clássicos</span>
+            <p class="sub" style="margin: 0.4rem 0 0.8rem">
+              10 clássicos da literatura mundial
+            </p>
+            <div class="rating-bar-track" style="height: 12px">
+              <div
+                class="rating-bar-fill"
+                style="
+                  width: 40%;
+                  background: linear-gradient(
+                    90deg,
+                    var(--gold),
+                    var(--moss-500)
+                  );
+                "
+              ></div>
+            </div>
+            <p class="sub" style="margin-top: 0.5rem">
+              4 de 10 livros · 40% concluído
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== RANKING DOS LEITORES ============================== -->
+    <section class="section section-alt" id="ranking">
+      <div class="container">
+        <span class="eyebrow">Comunidade competitiva</span>
+        <h2 class="section-title" style="margin-bottom: var(--space-md)">
+          Ranking dos Leitores
+        </h2>
+        <div
+          style="
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-soft);
+            overflow: hidden;
+          "
+        >
+          <div class="comment-card" style="padding: 1.1rem 1.6rem">
+            <span
+              style="
+                font-family: var(--font-mono);
+                font-weight: 700;
+                color: var(--gold);
+                width: 24px;
+              "
+              >1</span
+            >
+            <span class="testi-avatar">RC</span>
+            <div class="comment-body">
+              <span class="comment-name">Rafael Costa</span>
+            </div>
+            <span style="font-family: var(--font-mono); color: var(--brown-400)"
+              >89 livros</span
+            >
+          </div>
+          <div class="comment-card" style="padding: 1.1rem 1.6rem">
+            <span
+              style="
+                font-family: var(--font-mono);
+                font-weight: 700;
+                color: var(--brown-400);
+                width: 24px;
+              "
+              >2</span
+            >
+            <span
+              class="testi-avatar"
+              style="
+                background: linear-gradient(
+                  135deg,
+                  var(--gold-light),
+                  var(--gold)
+                );
+                color: var(--brown-950);
+              "
+              >MF</span
+            >
+            <div class="comment-body">
+              <span class="comment-name">Mariana Ferraz</span>
+            </div>
+            <span style="font-family: var(--font-mono); color: var(--brown-400)"
+              >76 livros</span
+            >
+          </div>
+          <div
+            class="comment-card"
+            style="padding: 1.1rem 1.6rem; background: var(--bege-light)"
+          >
+            <span
+              style="
+                font-family: var(--font-mono);
+                font-weight: 700;
+                color: var(--brown-400);
+                width: 24px;
+              "
+              >3</span
+            >
+            <span class="nav-avatar" style="width: 44px; height: 44px">JL</span>
+            <div class="comment-body">
+              <span class="comment-name">Joana Lima (você)</span>
+            </div>
+            <span style="font-family: var(--font-mono); color: var(--brown-400)"
+              >34 livros</span
+            >
+          </div>
+          <div class="comment-card" style="padding: 1.1rem 1.6rem">
+            <span
+              style="
+                font-family: var(--font-mono);
+                font-weight: 700;
+                color: var(--brown-400);
+                width: 24px;
+              "
+              >4</span
+            >
+            <span
+              class="testi-avatar"
+              style="
+                background: linear-gradient(135deg, #8a6a4a, var(--brown-800));
+              "
+              >TL</span
+            >
+            <div class="comment-body">
+              <span class="comment-name">Thiago Lemos</span>
+            </div>
+            <span style="font-family: var(--font-mono); color: var(--brown-400)"
+              >28 livros</span
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== NEWSLETTER ============================== -->
+    <section class="section">
+      <div class="container">
+        <div class="newsletter-panel anim-fadeIn">
+          <div>
+            <span class="eyebrow" style="color: var(--gold-light)"
+              >Não perca nenhum lançamento</span
+            >
+            <h2>Receba recomendações direto no seu e-mail</h2>
+          </div>
+          <form class="newsletter-form">
+            <input
+              type="email"
+              placeholder="seu@email.com"
+              aria-label="E-mail"
+            />
+            <button type="submit" class="btn btn-gold">Inscrever-se</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="index.html" class="logo" style="color: var(--bg)"
+              ><span class="logo-mark"></span> Estante</a
+            >
+            <p>
+              Uma plataforma para descobrir, organizar e viver histórias — feita
+              para quem ama ler.
+            </p>
+            <div class="footer-social">
+              <a href="#" aria-label="Instagram">◎</a>
+              <a href="#" aria-label="Twitter/X">✕</a>
+              <a href="#" aria-label="Pinterest">📌</a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h5>Explorar</h5>
+            <a href="index.html">Início</a><a href="livro.html">Livros</a
+            ><a href="perfil.html">Biblioteca</a><a href="#">Autores</a>
+          </div>
+          <div class="footer-col">
+            <h5>Comunidade</h5>
+            <a href="#desafios">Desafios</a><a href="#ranking">Ranking</a
+            ><a href="#">Clube do Livro</a><a href="#">Fóruns</a>
+          </div>
+          <div class="footer-col">
+            <h5>Empresa</h5>
+            <a href="#">Sobre nós</a><a href="#">Carreiras</a
+            ><a href="#">Imprensa</a><a href="#">Contato</a>
+          </div>
+          <div class="footer-col">
+            <h5>Legal</h5>
+            <a href="#">Privacidade</a><a href="#">Termos de uso</a
+            ><a href="#">Cookies</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Estante. Todos os direitos reservados.</span>
+          <span>Feito com 📖 para leitores de todos os gêneros.</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
