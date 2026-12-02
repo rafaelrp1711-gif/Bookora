@@ -1,6 +1,15 @@
 
 # 📚 Bookora — Sistema de Gestão de Biblioteca
 
+## Acesse o projeto
+
+A Bookora está disponível online através da Vercel.
+
+- Site: https://bookora-bice.vercel.app/
+- GitHub: https://github.com/rafaelrp1711-gif/Bookora
+
+Hospedagem: Vercel
+
 ## Sobre o projeto
 
 A Bookora é uma aplicação web desenvolvida para auxiliar no gerenciamento de uma biblioteca digital.
@@ -195,3 +204,10 @@ O projeto Bookora utiliza Git e GitHub para o controle de versões.
 - feature: desenvolvimento de funcionalidades e melhorias.
 
 As alterações são integradas por meio de Pull Requests.
+
+## Status do projeto
+
+Desenvolvimento concluído, testado e publicado.
+
+Todas as funcionalidades principais foram implementadas
+e testadas no ambiente local e no ambiente de produção.
