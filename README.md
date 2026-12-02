@@ -186,3 +186,12 @@ Desenvolvimento concluído. Em preparação para publicação.
 ---
 
 Bookora — Sua próxima história começa aqui.
+## Estratégia de versionamento
+
+O projeto Bookora utiliza Git e GitHub para o controle de versões.
+
+- main: versão oficial e estável do sistema.
+- develop: integração e testes das alterações.
+- feature: desenvolvimento de funcionalidades e melhorias.
+
+As alterações são integradas por meio de Pull Requests.
